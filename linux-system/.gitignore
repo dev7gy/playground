@@ -1,0 +1,54 @@
+# Build output
+# Put binaries in build/ or bin/ (see note at the bottom)
+build/
+bin/
+*.out
+*.exe
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.lo
+*.la
+
+# Compiler-generated dependency and intermediate files
+*.d
+*.i
+*.s
+*.gch
+*.pch
+
+# Debugging and profiling
+core
+core.*
+vgcore.*
+*.dSYM/
+gmon.out
+*.gcda
+*.gcno
+*.gcov
+perf.data
+perf.data.old
+
+# Runtime artifacts from exercises (FIFOs, sockets, temp files)
+*.fifo
+*.sock
+*.tmp
+*.log
+
+# clangd / editor tooling
+compile_commands.json
+.cache/
+.clangd
+
+# Editor and OS
+.vscode/
+*.swp
+*~
+.DS_Store
+
+# Note: C executables have no extension, so they can't be matched by pattern.
+# Build with `gcc ... -o build/<name>` so the build/ rule above covers them.
